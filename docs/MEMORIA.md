@@ -4,9 +4,24 @@ Impostazioni di lavoro concordate con Marco, valide per tutte le prossime sessio
 Questo file si carica in automatico da `CLAUDE.md`. Va aggiornato quando cambia una decisione.
 Stato dettagliato in `docs/STATO.md`, fotografia Vanta in `.vanta/punto-nave.md`.
 
-_Ultimo aggiornamento: 19/11/2026, dopo il rilascio della 0.16.0 (migliorie del §4 fatte;
-Perfeziona §0quater; forme intere §0ter; GENERA canonico §0bis). Prossimo passo: prove di Marco su
-schizzi e loghi veri in Illustrator._
+_Ultimo aggiornamento: 01/12/2026, preparando il video tutorial (problemi in §0quinquies). Prima:
+0.16.0 rilasciata (migliorie del §4; Perfeziona §0quater; forme intere §0ter; GENERA canonico §0bis)._
+
+## 0quinquies. Problemi trovati sui disegni ricalcati (01/12/2026) — DA SISTEMARE
+
+Trovati preparando il tutorial, sul gufo e sul maneki-neko ricalcati con Perfeziona (schizzi «a
+pennarello» in `docs/media`, illustrazioni Freepik). RICALCA funziona bene; dopo, il percorso guidato
+si rompe:
+- **CORREGGI · Archi perfetti** trasforma un arco piccolo in un disco intero (gufo: spostamento max
+  118 pt).
+- **CORREGGI · Allinea anchor** deforma il disegno (maneki: 532 punti allineati, fino a 61 pt).
+  Lezione: un limite assoluto allo spostamento (in % di D) avrebbe fermato entrambi.
+- **ANALIZZA** su un ricalco: cerchi enormi che allargano la vista (il logo diventa minuscolo) e,
+  nell'anteprima live, il logo non si vede.
+- **GENERA** su un ricalco: miniature confuse (Matematico, Strutturato, Sezione aurea).
+- Decisione di Marco: video in due parti. Parte 1 fatta (solo RICALCA,
+  `docs/media/compasso-tutorial-1-ricalca.mp4`); parte 2 (CORREGGI, ANALIZZA, GENERA) dopo la
+  correzione. Prima di correggere: specifica breve da far approvare.
 
 ## 0quater. RICALCA · Perfeziona (Marco, 19/11/2026; fatto nella 0.15.0)
 
