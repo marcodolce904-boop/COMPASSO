@@ -19,9 +19,11 @@ si rompe:
 - **ANALIZZA** su un ricalco: cerchi enormi che allargano la vista (il logo diventa minuscolo) e,
   nell'anteprima live, il logo non si vede.
 - **GENERA** su un ricalco: miniature confuse (Matematico, Strutturato, Sezione aurea).
-- Decisione di Marco: video in due parti. Parte 1 fatta (solo RICALCA,
-  `docs/media/compasso-tutorial-1-ricalca.mp4`); parte 2 (CORREGGI, ANALIZZA, GENERA) dopo la
-  correzione. Prima di correggere: specifica breve da far approvare.
+- Decisione di Marco: tutorial RICALCA fatto (`docs/media/compasso-tutorial-1-ricalca.mp4`,
+  pettirosso + maneki-neko); il video di CORREGGI, ANALIZZA e GENERA si fa dopo la correzione, ma
+  **non va annunciato** nei post. Prima di correggere: specifica breve da far approvare.
+- Comunicazione (Marco, 01/12): Compasso «oggi per Illustrator, presto anche per Figma»; il
+  pannello potrà essere usato anche da solo (senza Illustrator).
 
 ## 0quater. RICALCA · Perfeziona (Marco, 19/11/2026; fatto nella 0.15.0)
 
